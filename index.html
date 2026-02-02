@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Video Game Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-top">
+            <a href="#" class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>GameZone</span>
+            </a>
+            
+            <div class="location-selector">
+                <i class="fas fa-map-marker-alt"></i>
+                <div class="location-text">
+                    <span class="deliver-to">Deliver to</span>
+                    <span class="location">Los Angeles 90001</span>
+                </div>
+            </div>
+            
+            <div class="search-bar">
+                <select class="search-categories">
+                    <option>All</option>
+                    <option>Video Games</option>
+                    <option>Consoles</option>
+                    <option>Accessories</option>
+                    <option>PC Gaming</option>
+                </select>
+                <input type="text" placeholder="Search GameZone">
+                <button class="search-button">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="user-actions">
+                <div class="user-action">
+                    <div class="action-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="action-text">
+                        <span class="action-line-1">EN</span>
+                    </div>
+                </div>
+                
+                <div class="user-action">
+                    <div class="action-text">
+                        <span class="action-line-1">Hello, sign in</span>
+                        <span class="action-line-2">Account & Lists</span>
+                    </div>
+                </div>
+                
+                <div class="user-action">
+                    <div class="action-text">
+                        <span class="action-line-1">Returns</span>
+                        <span class="action-line-2">& Orders</span>
+                    </div>
+                </div>
+                
+                <div class="user-action cart-action">
+                    <div class="action-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="cart-count">3</div>
+                    </div>
+                    <div class="action-text">
+                        <span class="action-line-2">Cart</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="navbar-bottom">
+            <div class="nav-left">
+                <ul class="nav-links">
+                    <li class="nav-link all-categories">
+                        <i class="fas fa-bars"></i>
+                        <span>All</span>
+                    </li>
+                    <li class="nav-link"><a href="#">Today's Deals</a></li>
+                    <li class="nav-link"><a href="#">Best Sellers</a></li>
+                    <li class="nav-link"><a href="#">New Releases</a></li>
+                    <li class="nav-link"><a href="#">Prime Gaming</a></li>
+                    <li class="nav-link"><a href="#">Pre-orders</a></li>
+                    <li class="nav-link"><a href="#">PS5</a></li>
+                    <li class="nav-link"><a href="#">Xbox Series X</a></li>
+                    <li class="nav-link"><a href="#">Nintendo Switch</a></li>
+                    <li class="nav-link"><a href="#">PC Gaming</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-right">
+                <div class="nav-promo">
+                    <span>Black Friday deals live now</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active">
+                <div class="carousel-content">
+                    <h1>Black Friday Gaming Event</h1>
+                    <p>Save up to 70% on top titles, consoles, and accessories</p>
+                    <button class="shop-now-btn">Shop now</button>
+                </div>
+                <img src="images/photo-1607853202273-797f1c22a38e.avif" alt="Black Friday Gaming">
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="product-categories">
+        <div class="container">
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fab fa-playstation"></i>
+                    </div>
+                    <h3>PlayStation 5</h3>
+                    <p>Shop PS5 consoles, games, and accessories</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fab fa-xbox"></i>
+                    </div>
+                    <h3>Xbox Series X</h3>
+                    <p>Explore Xbox consoles and Game Pass</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Nintendo Switch</h3>
+                    <p>Find Nintendo games and accessories</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>PC Gaming</h3>
+                    <p>PC games, components, and peripherals</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Gaming Gear</h3>
+                    <p>Headsets, chairs, and gaming accessories</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Deals</h3>
+                    <p>Today's best gaming deals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <main class="container main-container">
+        <section class="featured-section">
+            <div class="section-header">
+                <h2 class="section-title">Best Sellers in Video Games</h2>
+                <a href="#" class="see-more">See more <i class="fas fa-chevron-right"></i></a>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">#1 Best Seller</div>
+                    <div class="product-image">
+                        <img src="images/Elden ring.jpg" alt="Elden Ring">
+                    </div>
+                    <h3 class="product-title">Elden Ring - PlayStation 5</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">4,238</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$49.99</span>
+                        <span class="original-price">$69.99</span>
+                        <span class="discount">(29% off)</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tue, Nov 28</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-badge">#2 Best Seller</div>
+                    <div class="product-image">
+                        <img src="images/The legend.jpg" alt="The Legend of Zelda">
+                    </div>
+                    <h3 class="product-title">The Legend of Zelda: Tears of the Kingdom - Nintendo Switch</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-count">6,542</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$59.99</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tomorrow, 8 AM - 12 PM</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-badge">#3 Best Seller</div>
+                    <div class="product-image">
+                        <img src="images/Call of Duty.jpg" alt="Call of Duty">
+                    </div>
+                    <h3 class="product-title">Call of Duty: Modern Warfare III - Xbox Series X</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-count">3,876</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$69.99</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tue, Nov 28</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-badge">#4 Best Seller</div>
+                    <div class="product-image">
+                        <img src="images/Spider-man 2.jpg" alt="Spider-Man">
+                    </div>
+                    <h3 class="product-title">Marvel's Spider-Man 2 - PlayStation 5</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">5,421</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$69.99</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tomorrow, 8 AM - 12 PM</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Releases -->
+        <section class="new-releases">
+            <div class="section-header">
+                <h2 class="section-title">New Releases</h2>
+                <a href="#" class="see-more">See more <i class="fas fa-chevron-right"></i></a>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/Final fantasy.jpg" alt="Final Fantasy">
+                    </div>
+                    <h3 class="product-title">Final Fantasy XVI - PlayStation 5</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">2,843</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$69.99</span>
+                        <span class="original-price">$79.99</span>
+                        <span class="discount">(13% off)</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tue, Nov 28</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/Starfield.jpg" alt="Starfield">
+                    </div>
+                    <h3 class="product-title">Starfield - Xbox Series X|S</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-count">4,127</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$69.99</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tomorrow, 8 AM - 12 PM</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/Baldur.jpg" alt="Baldur's Gate">
+                    </div>
+                    <h3 class="product-title">Baldur's Gate 3 - PC</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-count">8,932</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$59.99</span>
+                        <span class="original-price">$69.99</span>
+                        <span class="discount">(14% off)</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tue, Nov 28</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/Super mario.jpg" alt="Super Mario">
+                    </div>
+                    <h3 class="product-title">Super Mario Bros. Wonder - Nintendo Switch</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">3,754</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$59.99</span>
+                    </div>
+                    <div class="prime-delivery">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>FREE delivery Tomorrow, 8 AM - 12 PM</span>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        <i class="fas fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deal of the Day -->
+        <section class="deal-of-day">
+            <div class="deal-header">
+                <h2 class="section-title">Deal of the Day</h2>
+                <div class="deal-timer">
+                    <span>Ends in:</span>
+                    <div class="timer">
+                        <span class="time-unit">12</span>
+                        <span class="time-separator">:</span>
+                        <span class="time-unit">45</span>
+                        <span class="time-separator">:</span>
+                        <span class="time-unit">33</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="deal-content">
+                <div class="deal-product">
+                    <div class="deal-image">
+                        <img src="images/Bundle.jpg" alt="PlayStation 5 Console">
+                    </div>
+                    <div class="deal-details">
+                        <h3>PlayStation 5 Console - Marvel's Spider-Man 2 Bundle</h3>
+                        <div class="deal-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">8,456</span>
+                        </div>
+                        <div class="deal-price">
+                            <span class="current-price">$499.99</span>
+                            <span class="original-price">$599.99</span>
+                            <span class="discount">(17% off)</span>
+                        </div>
+                        <div class="deal-description">
+                            <p>Includes: PlayStation 5 Console, DualSense Wireless Controller, Marvel's Spider-Man 2 game, HDMI Cable, AC power cord, USB cable, Base, Printed materials</p>
+                        </div>
+                        <button class="shop-deal-btn">Shop this deal</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Get to Know Us</h3>
+                        <ul>
+                            <li><a href="#">About GameZone</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press Releases</a></li>
+                            <li><a href="#">GameZone Science</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h3>Make Money with Us</h3>
+                        <ul>
+                            <li><a href="#">Sell on GameZone</a></li>
+                            <li><a href="#">Become an Affiliate</a></li>
+                            <li><a href="#">Advertise Your Products</a></li>
+                            <li><a href="#">Self-Publish with Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h3>GameZone Payment</h3>
+                        <ul>
+                            <li><a href="#">GameZone Business Card</a></li>
+                            <li><a href="#">Shop with Points</a></li>
+                            <li><a href="#">Reload Your Balance</a></li>
+                            <li><a href="#">Currency Converter</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h3>Let Us Help You</h3>
+                        <ul>
+                            <li><a href="#">Your Account</a></li>
+                            <li><a href="#">Your Orders</a></li>
+                            <li><a href="#">Shipping Rates & Policies</a></li>
+                            <li><a href="#">Returns & Replacements</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-logo">
+                    <i class="fas fa-gamepad"></i>
+                    <span>GameZone</span>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#">Conditions of Use</a>
+                    <a href="#">Privacy Notice</a>
+                    <a href="#">Your Ads Privacy Choices</a>
+                </div>
+                
+                <div class="copyright">
+                    <p>&copy; 2023 GameZone.com, Inc. or its affiliates. All game titles, content, and trademarks are property of their respective owners.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Cart functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const addToCartButtons = document.querySelectorAll('.add-to-cart-btn, .shop-deal-btn');
+            const cartCount = document.querySelector('.cart-count');
+            
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Update cart count
+                    let currentCount = parseInt(cartCount.textContent);
+                    cartCount.textContent = currentCount + 1;
+                    
+                    // Visual feedback
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-check"></i> Added';
+                    this.style.backgroundColor = '#28a745';
+                    
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.style.backgroundColor = '';
+                    }, 1500);
+                });
+            });
+            
+            // Search functionality
+            const searchButton = document.querySelector('.search-button');
+            const searchInput = document.querySelector('.search-bar input');
+            
+            searchButton.addEventListener('click', function() {
+                if(searchInput.value.trim()) {
+                    alert(`Searching for: ${searchInput.value}`);
+                }
+            });
+            
+            searchInput.addEventListener('keypress', function(e) {
+                if(e.key === 'Enter' && this.value.trim()) {
+                    alert(`Searching for: ${this.value}`);
+                }
+            });
+            
+            // Carousel functionality
+            const carouselPrev = document.querySelector('.carousel-prev');
+            const carouselNext = document.querySelector('.carousel-next');
+            const indicators = document.querySelectorAll('.indicator');
+            const carouselSlide = document.querySelector('.carousel-slide');
+            
+            let currentSlide = 0;
+            
+            function updateCarousel() {
+                indicators.forEach((indicator, index) => {
+                    if(index === currentSlide) {
+                        indicator.classList.add('active');
+                    } else {
+                        indicator.classList.remove('active');
+                    }
+                });
+                
+                // In a real implementation, you would switch between different slides
+                // For this demo, we'll just update the image
+                const images = [
+                    'https://images.unsplash.com/photo-1607853202273-797f1c22a38e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80',
+                    'https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80',
+                    'https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80'
+                ];
+                
+                const carouselImage = carouselSlide.querySelector('img');
+                carouselImage.src = images[currentSlide];
+            }
+            
+            carouselNext.addEventListener('click', function() {
+                currentSlide = (currentSlide + 1) % 3;
+                updateCarousel();
+            });
+            
+            carouselPrev.addEventListener('click', function() {
+                currentSlide = (currentSlide - 1 + 3) % 3;
+                updateCarousel();
+            });
+            
+            // Timer countdown
+            function updateTimer() {
+                const timerElement = document.querySelector('.timer');
+                const hours = document.querySelector('.time-unit:nth-child(1)');
+                const minutes = document.querySelector('.time-unit:nth-child(3)');
+                const seconds = document.querySelector('.time-unit:nth-child(5)');
+                
+                // In a real implementation, you would calculate actual time remaining
+                // For demo purposes, we'll just update randomly
+                setInterval(() => {
+                    let h = parseInt(hours.textContent);
+                    let m = parseInt(minutes.textContent);
+                    let s = parseInt(seconds.textContent);
+                    
+                    s--;
+                    
+                    if(s < 0) {
+                        s = 59;
+                        m--;
+                        
+                        if(m < 0) {
+                            m = 59;
+                            h--;
+                            
+                            if(h < 0) {
+                                h = 23;
+                                m = 59;
+                                s = 59;
+                            }
+                        }
+                    }
+                    
+                    hours.textContent = h.toString().padStart(2, '0');
+                    minutes.textContent = m.toString().padStart(2, '0');
+                    seconds.textContent = s.toString().padStart(2, '0');
+                }, 1000);
+            }
+            
+            updateTimer();
+        });
+    </script>
+</body>
+</html>
